@@ -5,7 +5,7 @@ report_year,utility_name,peer_group,customers,outage_minutes,outages_per_custome
 2019,CenterPoint Energy,Other large utilities,2564204.0,140.9,1.303,108.2
 2019,Commonwealth Edison Co,Other large utilities,4131059.0,51.3,0.63,81.5
 2019,Connecticut Light & Power Co,Other large utilities,1275462.0,66.8,0.648,103.1
-2019,Consumers Energy Co,Other large utilities,1828424.0,233.3,1.124,207.6
+2019,Consumers Energy Co - (MI),Other large utilities,1828424.0,233.3,1.124,207.6
 2019,DTE Electric Company,Other large utilities,2210201.0,202.4,1.136,178.1
 2019,"Duke Energy Carolinas, LLC",Other large utilities,2626427.0,170.9,1.042,164.0
 2019,"Duke Energy Florida, LLC",Other large utilities,1871645.0,98.0,1.12,87.5
@@ -37,7 +37,7 @@ report_year,utility_name,peer_group,customers,outage_minutes,outages_per_custome
 2020,CenterPoint Energy,Other large utilities,2610562.0,138.2,1.316,105.0
 2020,Commonwealth Edison Co,Other large utilities,4153856.0,40.0,0.55,72.6
 2020,Connecticut Light & Power Co,Other large utilities,1281157.0,69.7,0.69,101.0
-2020,Consumers Energy Co,Other large utilities,1843992.0,194.7,1.034,188.3
+2020,Consumers Energy Co - (MI),Other large utilities,1843992.0,194.7,1.034,188.3
 2020,DTE Electric Company,Other large utilities,2204114.0,141.9,1.014,139.9
 2020,"Duke Energy Carolinas, LLC",Other large utilities,2739865.0,179.7,1.186,151.4
 2020,"Duke Energy Florida, LLC",Other large utilities,1898003.0,98.0,1.16,84.5
@@ -69,7 +69,7 @@ report_year,utility_name,peer_group,customers,outage_minutes,outages_per_custome
 2021,CenterPoint Energy,Other large utilities,2667346.0,149.9,1.419,105.6
 2021,Commonwealth Edison Co,Other large utilities,4175582.0,43.5,0.59,73.7
 2021,Connecticut Light & Power Co,Other large utilities,1286768.0,76.0,0.686,110.8
-2021,Consumers Energy Co,Other large utilities,1857586.0,227.9,1.053,216.4
+2021,Consumers Energy Co - (MI),Other large utilities,1857586.0,227.9,1.053,216.4
 2021,DTE Electric Company,Other large utilities,2226029.0,135.6,0.924,146.8
 2021,"Duke Energy Carolinas, LLC",Other large utilities,2713014.0,152.3,1.101,138.3
 2021,"Duke Energy Florida, LLC",Other large utilities,1902535.0,89.7,1.004,89.3
@@ -101,7 +101,7 @@ report_year,utility_name,peer_group,customers,outage_minutes,outages_per_custome
 2022,CenterPoint Energy,Other large utilities,2722082.0,170.2,1.573,108.2
 2022,Commonwealth Edison Co,Other large utilities,4194257.0,37.6,0.52,72.4
 2022,Connecticut Light & Power Co,Other large utilities,1293731.0,73.4,0.672,109.2
-2022,Consumers Energy Co,Other large utilities,1861956.0,182.0,0.961,189.4
+2022,Consumers Energy Co - (MI),Other large utilities,1861956.0,182.0,0.961,189.4
 2022,DTE Electric Company,Other large utilities,2240565.0,146.2,0.98,149.1
 2022,"Duke Energy Carolinas, LLC",Other large utilities,2764281.0,183.1,1.317,139.0
 2022,"Duke Energy Florida, LLC",Other large utilities,1924499.0,94.6,1.093,86.5

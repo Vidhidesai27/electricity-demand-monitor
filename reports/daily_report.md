@@ -1,6 +1,6 @@
 # Daily Maintenance Planning Report
 
-Updated December 25, 2026 at 20:15 UTC. All data checks passed.
+Updated December 25, 2026 at 23:53 UTC. All data checks passed.
 
 ## Latest full day: Wednesday, December 23, 2026
 
@@ -16,8 +16,8 @@ Updated December 25, 2026 at 20:15 UTC. All data checks passed.
 | Sun Dec 27 | 64 | 10:00 to 14:00 | Plan work here |
 | Mon Dec 28 | 62 | 11:00 to 15:00 | Plan work here |
 | Tue Dec 29 | 59 | 11:00 to 15:00 | Plan work here |
-| Wed Dec 30 | 58 | 11:00 to 15:00 | Plan work here |
-| Thu Dec 31 | 58 | 11:00 to 15:00 | Plan work here |
+| Wed Dec 30 | 57 | 11:00 to 15:00 | Plan work here |
+| Thu Dec 31 | 56 | 11:00 to 15:00 | Plan work here |
 
 ## Monthly plan
 
@@ -52,4 +52,4 @@ In total, that is about 9.3 million extra customer hours without power.
 - Reliability figures exclude major event days. They do not show the cause of outages.
 - Planning limits are assumptions made for this project, not official PG&E rules.
 
-Sources: EIA Hourly Grid Monitor, Open-Meteo, and EIA Form 861 through PUDL.
+Sources: EIA Hourly Grid Monitor, Open-Meteo, National Weather Service, and EIA Form 861 through PUDL.
