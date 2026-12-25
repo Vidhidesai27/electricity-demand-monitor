@@ -1,0 +1,225 @@
+report_year,utility_name,peer_group,customers,outage_minutes,outages_per_customer,restoration_minutes
+2019,Ameren Illinois Company,Other large utilities,1244558.0,132.3,0.995,133.0
+2019,Arizona Public Service Co,Other large utilities,1261999.0,86.8,0.843,103.0
+2019,Baltimore Gas & Electric Co,Other large utilities,1294802.0,81.8,0.84,97.4
+2019,CenterPoint Energy,Other large utilities,2564204.0,140.9,1.303,108.2
+2019,Commonwealth Edison Co,Other large utilities,4131059.0,51.3,0.63,81.5
+2019,Connecticut Light & Power Co,Other large utilities,1275462.0,66.8,0.648,103.1
+2019,Consumers Energy Co,Other large utilities,1828424.0,233.3,1.124,207.6
+2019,DTE Electric Company,Other large utilities,2210201.0,202.4,1.136,178.1
+2019,"Duke Energy Carolinas, LLC",Other large utilities,2626427.0,170.9,1.042,164.0
+2019,"Duke Energy Florida, LLC",Other large utilities,1871645.0,98.0,1.12,87.5
+2019,Duke Energy Progress - (NC),Other large utilities,1577021.0,148.8,1.301,114.4
+2019,Entergy Louisiana LLC,Other large utilities,1107688.0,208.0,1.517,137.1
+2019,Florida Power & Light Co,Other large utilities,5086544.0,51.5,0.6,85.8
+2019,Georgia Power Co,Other large utilities,2493389.0,141.8,1.27,111.6
+2019,Jersey Central Power & Lt Co,Other large utilities,1117687.0,173.8,1.553,111.9
+2019,NSTAR Electric Company,Other large utilities,1434715.0,70.3,0.735,95.6
+2019,Nevada Power Co,Other large utilities,1003589.0,37.7,0.43,87.6
+2019,Niagara Mohawk Power Corp.,Other large utilities,1653855.0,135.6,1.053,128.7
+2019,Northern States Power Co - Minnesota,Other large utilities,1464143.0,77.1,0.709,108.7
+2019,Ohio Edison Co,Other large utilities,1042023.0,108.8,1.036,105.0
+2019,Ohio Power Co,Other large utilities,1486637.0,202.4,1.388,145.8
+2019,PECO Energy Co,Other large utilities,1656246.0,94.0,0.87,108.0
+2019,PPL Electric Utilities Corp,Other large utilities,1429035.0,74.3,0.66,112.6
+2019,PacifiCorp,Other large utilities,1976599.0,111.4,0.979,113.8
+2019,Pacific Gas & Electric Co.,PG&E,5589368.0,134.1,0.995,134.8
+2019,Public Service Co of Colorado,Other large utilities,1409868.0,92.7,0.875,105.9
+2019,Public Service Elec & Gas Co,Other large utilities,2400252.0,48.1,0.67,71.8
+2019,Puget Sound Energy Inc,Other large utilities,1165638.0,136.0,0.96,141.7
+2019,San Diego Gas & Electric Co,SDG&E,1478587.0,68.6,0.596,115.2
+2019,Southern California Edison Co,SCE,5151098.0,90.8,0.87,104.3
+2019,Union Electric Co - (MO),Other large utilities,1237819.0,106.0,0.9,117.8
+2019,Wisconsin Electric Power Co,Other large utilities,1136654.0,85.0,0.65,130.8
+2020,Ameren Illinois Company,Other large utilities,1249150.0,101.3,0.82,123.5
+2020,Arizona Public Service Co,Other large utilities,1285518.0,78.6,0.85,92.5
+2020,Baltimore Gas & Electric Co,Other large utilities,1304427.0,77.9,0.776,100.4
+2020,CenterPoint Energy,Other large utilities,2610562.0,138.2,1.316,105.0
+2020,Commonwealth Edison Co,Other large utilities,4153856.0,40.0,0.55,72.6
+2020,Connecticut Light & Power Co,Other large utilities,1281157.0,69.7,0.69,101.0
+2020,Consumers Energy Co,Other large utilities,1843992.0,194.7,1.034,188.3
+2020,DTE Electric Company,Other large utilities,2204114.0,141.9,1.014,139.9
+2020,"Duke Energy Carolinas, LLC",Other large utilities,2739865.0,179.7,1.186,151.4
+2020,"Duke Energy Florida, LLC",Other large utilities,1898003.0,98.0,1.16,84.5
+2020,Duke Energy Progress - (NC),Other large utilities,1618158.0,145.5,1.362,106.8
+2020,Entergy Louisiana LLC,Other large utilities,1117845.0,211.9,1.443,146.8
+2020,Florida Power & Light Co,Other large utilities,5158044.0,49.2,0.59,83.3
+2020,Georgia Power Co,Other large utilities,2527010.0,142.2,1.33,106.9
+2020,Jersey Central Power & Lt Co,Other large utilities,1124901.0,185.9,1.692,109.9
+2020,NSTAR Electric Company,Other large utilities,1446211.0,65.0,0.715,90.9
+2020,Nevada Power Co,Other large utilities,1025666.0,39.8,0.43,92.5
+2020,Niagara Mohawk Power Corp.,Other large utilities,1663243.0,144.5,1.093,132.2
+2020,Northern States Power Co - Minnesota,Other large utilities,1485624.0,91.1,0.919,99.1
+2020,Ohio Edison Co,Other large utilities,1046570.0,108.6,1.066,101.9
+2020,Ohio Power Co,Other large utilities,1499447.0,166.8,1.239,134.6
+2020,PECO Energy Co,Other large utilities,1672521.0,76.0,0.82,92.7
+2020,PPL Electric Utilities Corp,Other large utilities,1438204.0,68.6,0.69,99.4
+2020,PacifiCorp,Other large utilities,1982346.0,110.9,1.017,109.0
+2020,Pacific Gas & Electric Co.,PG&E,5631670.0,137.0,1.037,132.1
+2020,Public Service Co of Colorado,Other large utilities,1441506.0,83.3,0.851,97.9
+2020,Public Service Elec & Gas Co,Other large utilities,2430197.0,44.7,0.62,72.1
+2020,Puget Sound Energy Inc,Other large utilities,1180611.0,171.0,1.06,161.3
+2020,San Diego Gas & Electric Co,SDG&E,1491385.0,70.7,0.678,104.3
+2020,Southern California Edison Co,SCE,5183307.0,91.3,0.87,104.9
+2020,Union Electric Co - (MO),Other large utilities,1246722.0,86.0,0.71,121.1
+2020,Wisconsin Electric Power Co,Other large utilities,1148522.0,94.0,0.7,134.3
+2021,Ameren Illinois Company,Other large utilities,1251487.0,117.8,0.88,133.9
+2021,Arizona Public Service Co,Other large utilities,1314670.0,87.4,0.89,98.2
+2021,Baltimore Gas & Electric Co,Other large utilities,1317596.0,76.7,0.766,100.2
+2021,CenterPoint Energy,Other large utilities,2667346.0,149.9,1.419,105.6
+2021,Commonwealth Edison Co,Other large utilities,4175582.0,43.5,0.59,73.7
+2021,Connecticut Light & Power Co,Other large utilities,1286768.0,76.0,0.686,110.8
+2021,Consumers Energy Co,Other large utilities,1857586.0,227.9,1.053,216.4
+2021,DTE Electric Company,Other large utilities,2226029.0,135.6,0.924,146.8
+2021,"Duke Energy Carolinas, LLC",Other large utilities,2713014.0,152.3,1.101,138.3
+2021,"Duke Energy Florida, LLC",Other large utilities,1902535.0,89.7,1.004,89.3
+2021,Duke Energy Progress - (NC),Other large utilities,1643859.0,129.5,1.201,107.8
+2021,Entergy Louisiana LLC,Other large utilities,1121813.0,246.6,1.618,152.4
+2021,Florida Power & Light Co,Other large utilities,5241308.0,44.9,0.51,87.9
+2021,Georgia Power Co,Other large utilities,2570320.0,141.1,1.25,112.9
+2021,Jersey Central Power & Lt Co,Other large utilities,1130992.0,192.4,1.59,121.0
+2021,NSTAR Electric Company,Other large utilities,1450541.0,75.8,0.732,103.6
+2021,Nevada Power Co,Other large utilities,1043662.0,52.0,0.542,95.8
+2021,Niagara Mohawk Power Corp.,Other large utilities,1674003.0,133.7,1.118,119.6
+2021,Northern States Power Co - Minnesota,Other large utilities,1503517.9,89.3,0.897,99.5
+2021,Ohio Edison Co,Other large utilities,1049301.0,114.4,1.233,92.8
+2021,Ohio Power Co,Other large utilities,1509795.0,171.4,1.256,136.5
+2021,PECO Energy Co,Other large utilities,1675093.0,88.0,0.83,106.0
+2021,PPL Electric Utilities Corp,Other large utilities,1445613.0,84.5,0.64,132.0
+2021,PacifiCorp,Other large utilities,2048818.0,109.9,0.967,113.6
+2021,Pacific Gas & Electric Co.,PG&E,5675418.0,218.2,1.318,165.6
+2021,Public Service Co of Colorado,Other large utilities,1462928.8,130.6,0.999,130.7
+2021,Public Service Elec & Gas Co,Other large utilities,2457427.0,41.5,0.604,68.7
+2021,Puget Sound Energy Inc,Other large utilities,1192766.0,207.0,1.26,164.3
+2021,San Diego Gas & Electric Co,SDG&E,1488695.0,71.6,0.665,107.7
+2021,Southern California Edison Co,SCE,5201994.0,103.8,0.96,108.1
+2021,Union Electric Co - (MO),Other large utilities,1255585.0,90.0,0.69,130.4
+2021,Wisconsin Electric Power Co,Other large utilities,1177168.0,102.0,0.73,139.7
+2022,Ameren Illinois Company,Other large utilities,1251346.0,114.9,0.88,130.6
+2022,Arizona Public Service Co,Other large utilities,1345376.0,84.0,0.89,94.4
+2022,Baltimore Gas & Electric Co,Other large utilities,1323883.0,83.4,0.823,101.4
+2022,CenterPoint Energy,Other large utilities,2722082.0,170.2,1.573,108.2
+2022,Commonwealth Edison Co,Other large utilities,4194257.0,37.6,0.52,72.4
+2022,Connecticut Light & Power Co,Other large utilities,1293731.0,73.4,0.672,109.2
+2022,Consumers Energy Co,Other large utilities,1861956.0,182.0,0.961,189.4
+2022,DTE Electric Company,Other large utilities,2240565.0,146.2,0.98,149.1
+2022,"Duke Energy Carolinas, LLC",Other large utilities,2764281.0,183.1,1.317,139.0
+2022,"Duke Energy Florida, LLC",Other large utilities,1924499.0,94.6,1.093,86.5
+2022,Duke Energy Progress - (NC),Other large utilities,1668933.0,140.4,1.275,110.1
+2022,Entergy Louisiana LLC,Other large utilities,1118558.0,233.8,1.658,141.0
+2022,Florida Power & Light Co,Other large utilities,5764583.0,48.1,0.55,87.4
+2022,Georgia Power Co,Other large utilities,2606098.0,142.4,1.27,112.2
+2022,Jersey Central Power & Lt Co,Other large utilities,1134316.0,190.8,1.562,122.1
+2022,NSTAR Electric Company,Other large utilities,1471114.0,68.5,0.751,91.2
+2022,Nevada Power Co,Other large utilities,1059071.0,52.1,0.51,102.3
+2022,Niagara Mohawk Power Corp.,Other large utilities,1678861.0,152.7,1.18,129.4
+2022,Northern States Power Co - Minnesota,Other large utilities,1523333.8,86.5,0.842,102.7
+2022,Ohio Edison Co,Other large utilities,1052033.0,115.0,1.203,95.6
+2022,Ohio Power Co,Other large utilities,1518267.0,179.4,1.193,150.4
+2022,PECO Energy Co,Other large utilities,1681300.0,82.0,0.78,105.1
+2022,PPL Electric Utilities Corp,Other large utilities,1451714.0,89.3,0.738,121.0
+2022,PacifiCorp,Other large utilities,2048818.0,109.7,0.94,116.7
+2022,Pacific Gas & Electric Co.,PG&E,5713342.0,255.8,1.63,156.9
+2022,Public Service Co of Colorado,Other large utilities,1483419.1,111.8,1.045,107.0
+2022,Public Service Elec & Gas Co,Other large utilities,2486124.0,33.9,0.55,61.7
+2022,Puget Sound Energy Inc,Other large utilities,1208346.0,196.0,1.09,179.8
+2022,San Diego Gas & Electric Co,SDG&E,1499269.0,70.4,0.591,119.1
+2022,Southern California Edison Co,SCE,5240509.0,101.0,0.964,104.8
+2022,Union Electric Co - (MO),Other large utilities,1266044.0,92.0,0.73,126.0
+2022,Wisconsin Electric Power Co,Other large utilities,1187190.0,121.0,0.82,147.6
+2023,Ameren Illinois Company,Other large utilities,1249587.0,113.9,0.82,138.9
+2023,Arizona Public Service Co,Other large utilities,1370252.0,82.1,0.81,101.3
+2023,Baltimore Gas & Electric Co,Other large utilities,1333058.0,60.4,0.695,87.0
+2023,CenterPoint Energy,Other large utilities,2761886.0,144.3,1.583,91.2
+2023,Commonwealth Edison Co,Other large utilities,4210328.0,35.0,0.48,73.0
+2023,Connecticut Light & Power Co,Other large utilities,1307124.0,75.6,0.667,113.3
+2023,Consumers Energy Co - (MI),Other large utilities,1871372.0,176.4,0.956,184.5
+2023,DTE Electric Company,Other large utilities,2252226.0,156.8,0.855,183.4
+2023,"Duke Energy Carolinas, LLC",Other large utilities,2823868.0,198.4,1.461,135.8
+2023,"Duke Energy Florida, LLC",Other large utilities,1982643.0,83.6,0.957,87.4
+2023,Duke Energy Progress - (NC),Other large utilities,1749924.0,145.4,1.242,117.1
+2023,Entergy Louisiana LLC,Other large utilities,1120035.0,179.3,1.265,141.7
+2023,Florida Power & Light Co,Other large utilities,5867355.0,49.7,0.51,97.4
+2023,Georgia Power Co,Other large utilities,2681963.0,139.6,1.24,112.6
+2023,Jersey Central Power & Lt Co,Other large utilities,1143615.0,220.3,1.564,140.8
+2023,NSTAR Electric Company,Other large utilities,1307124.0,75.6,0.667,113.3
+2023,Nevada Power Co,Other large utilities,1074758.0,53.7,0.51,105.3
+2023,Niagara Mohawk Power Corp.,Other large utilities,1679983.0,132.4,0.978,135.4
+2023,Northern States Power Co - Minnesota,Other large utilities,1539284.0,81.7,0.827,98.7
+2023,Ohio Edison Co,Other large utilities,1060776.0,107.2,0.971,110.4
+2023,Ohio Power Co,Other large utilities,1524255.0,147.6,0.96,153.7
+2023,PECO Energy Co,Other large utilities,1685774.0,79.0,0.76,103.9
+2023,PPL Electric Utilities Corp,Other large utilities,1456541.0,91.5,0.642,142.5
+2023,PacifiCorp,Other large utilities,2054233.0,105.4,0.906,116.4
+2023,Pacific Gas & Electric Co.,PG&E,5750834.0,255.9,1.558,164.2
+2023,Public Service Co of Colorado,Other large utilities,1502135.0,104.2,0.98,106.3
+2023,Public Service Elec & Gas Co,Other large utilities,2512548.0,35.6,0.55,64.8
+2023,Puget Sound Energy Inc,Other large utilities,1222236.0,167.0,1.1,151.8
+2023,San Diego Gas & Electric Co,SDG&E,1512562.0,70.6,0.587,120.3
+2023,Southern California Edison Co,SCE,5275302.0,95.9,0.937,102.3
+2023,Union Electric Co - (MO),Other large utilities,1274688.0,93.0,0.67,138.8
+2023,Wisconsin Electric Power Co,Other large utilities,1205918.0,85.0,0.68,125.0
+2024,Ameren Illinois Company,Other large utilities,1249900.0,120.6,0.91,132.5
+2024,Arizona Public Service Co,Other large utilities,1395614.0,80.9,0.88,91.9
+2024,Baltimore Gas & Electric Co,Other large utilities,1341009.0,66.7,0.626,106.5
+2024,CenterPoint Energy,Other large utilities,2847806.0,150.1,1.623,92.5
+2024,Commonwealth Edison Co,Other large utilities,4229904.0,35.6,0.49,72.7
+2024,Connecticut Light & Power Co,Other large utilities,1326461.0,76.9,0.649,118.5
+2024,Consumers Energy Co - (MI),Other large utilities,1889301.0,155.0,0.877,176.7
+2024,DTE Electric Company,Other large utilities,2261010.0,159.2,0.942,169.0
+2024,"Duke Energy Carolinas, LLC",Other large utilities,2881848.0,170.7,1.248,136.8
+2024,"Duke Energy Florida, LLC",Other large utilities,2016207.0,83.5,0.955,87.4
+2024,Duke Energy Progress - (NC),Other large utilities,1794161.0,139.8,1.191,117.4
+2024,Entergy Louisiana LLC,Other large utilities,1124748.0,213.2,1.553,137.3
+2024,Florida Power & Light Co,Other large utilities,5976022.0,45.7,0.44,103.8
+2024,Georgia Power Co,Other large utilities,2717959.0,127.9,1.02,125.4
+2024,Jersey Central Power & Lt Co,Other large utilities,1147443.0,254.8,1.952,130.5
+2024,NSTAR Electric Company,Other large utilities,1462127.0,66.1,0.639,103.4
+2024,Nevada Power Co,Other large utilities,1093488.0,51.6,0.53,97.3
+2024,Niagara Mohawk Power Corp.,Other large utilities,1690739.0,140.7,1.053,133.6
+2024,Northern States Power Co - Minnesota,Other large utilities,1561393.0,103.8,1.027,101.1
+2024,Ohio Edison Co,Other large utilities,1067091.0,114.0,1.027,111.0
+2024,Ohio Power Co,Other large utilities,1535393.0,158.1,0.991,159.5
+2024,PECO Energy Co,Other large utilities,1688261.0,60.0,0.67,89.6
+2024,PPL Electric Utilities Corp,Other large utilities,1470255.0,90.3,0.661,136.6
+2024,PacifiCorp,Other large utilities,2089798.0,109.8,0.977,112.5
+2024,Pacific Gas & Electric Co.,PG&E,5795693.0,275.6,1.824,151.1
+2024,Public Service Co of Colorado,Other large utilities,1523795.0,158.0,1.36,116.2
+2024,Public Service Elec & Gas Co,Other large utilities,2534077.0,39.3,0.55,71.4
+2024,Puget Sound Energy Inc,Other large utilities,1240043.0,203.0,1.2,169.2
+2024,San Diego Gas & Electric Co,SDG&E,1527274.0,71.1,0.542,131.2
+2024,Southern California Edison Co,SCE,5316264.0,100.2,0.901,111.3
+2024,Union Electric Co - (MO),Other large utilities,1283126.0,94.0,0.67,140.3
+2024,Wisconsin Electric Power Co,Other large utilities,1212936.0,109.0,0.74,147.3
+2025,Ameren Illinois Company,Other large utilities,1251245.0,129.6,0.94,137.9
+2025,Arizona Public Service Co,Other large utilities,1426947.0,73.1,0.842,86.8
+2025,Baltimore Gas & Electric Co,Other large utilities,1345150.0,65.4,0.639,102.4
+2025,CenterPoint Energy,Other large utilities,2898292.0,151.1,1.766,85.6
+2025,Commonwealth Edison Co,Other large utilities,4194773.0,38.0,0.54,70.4
+2025,Connecticut Light & Power Co,Other large utilities,1345292.0,85.4,0.685,124.7
+2025,Consumers Energy Co - (MI),Other large utilities,1899459.0,163.5,0.875,186.8
+2025,DTE Electric Company,Other large utilities,2275368.0,150.7,1.068,141.1
+2025,"Duke Energy Carolinas, LLC",Other large utilities,2932176.0,164.0,1.179,139.0
+2025,"Duke Energy Florida, LLC",Other large utilities,2049650.0,82.0,0.963,85.2
+2025,Duke Energy Progress - (NC),Other large utilities,1860330.0,140.8,1.241,113.5
+2025,Entergy Louisiana LLC,Other large utilities,1129260.0,218.1,1.664,131.1
+2025,Florida Power & Light Co,Other large utilities,6071776.0,44.6,0.43,103.6
+2025,Georgia Power Co,Other large utilities,2803950.0,154.9,1.437,107.8
+2025,Jersey Central Power & Lt Co,Other large utilities,1153378.0,234.1,1.889,124.0
+2025,NSTAR Electric Company,Other large utilities,1463349.0,65.8,0.658,100.0
+2025,Nevada Power Co,Other large utilities,1113426.0,53.8,0.58,92.8
+2025,Niagara Mohawk Power Corp.,Other large utilities,1692175.0,140.2,1.11,126.3
+2025,Northern States Power Co - Minnesota,Other large utilities,1579620.0,107.6,1.026,104.9
+2025,Ohio Edison Co,Other large utilities,1067297.0,131.4,1.232,106.7
+2025,Ohio Power Co,Other large utilities,1543930.0,145.2,1.084,133.9
+2025,PECO Energy Co,Other large utilities,1698536.0,59.3,0.67,88.5
+2025,PPL Electric Utilities Corp,Other large utilities,1477678.0,115.6,0.765,151.1
+2025,PacifiCorp,Other large utilities,2126984.0,105.1,0.929,113.1
+2025,Pacific Gas & Electric Co.,PG&E,5633083.0,207.8,1.502,138.3
+2025,Public Service Co of Colorado,Other large utilities,1542120.0,149.2,1.36,109.7
+2025,Public Service Elec & Gas Co,Other large utilities,2575136.0,42.6,0.63,67.6
+2025,Puget Sound Energy Inc,Other large utilities,1258468.0,178.0,1.1,161.8
+2025,San Diego Gas & Electric Co,SDG&E,1541412.0,67.8,0.509,133.2
+2025,Southern California Edison Co,SCE,5343161.0,116.4,0.963,120.8
+2025,Union Electric Co - (MO),Other large utilities,1284472.0,119.0,0.76,156.6
+2025,Wisconsin Electric Power Co,Other large utilities,1228534.0,93.0,0.66,140.9

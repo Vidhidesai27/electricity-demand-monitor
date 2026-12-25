@@ -1,0 +1,54 @@
+# Runs the maintenance planning pipeline once a day
+# Why: keeps the dashboard and report current without manual work
+# What it proves: a scheduled, monitored data pipeline
+
+name: Daily pipeline
+
+on:
+  # 15:20 UTC is 7:20 am in California in winter and 8:20 am in summer
+  schedule:
+    - cron: "20 15 * * *"
+  # Also allow a manual run from the Actions tab
+  workflow_dispatch:
+
+# Allow the job to save updated files to this repo
+permissions:
+  contents: write
+
+# Prevent two runs from saving at the same time
+concurrency:
+  group: daily-pipeline
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      # Copy the repo files to the GitHub machine
+      - uses: actions/checkout@v5
+
+      # Install Python and the needed packages
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+
+      # Run every step, using the hidden API key
+      - name: Run pipeline
+        env:
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+        run: python pipeline.py
+
+      # Show the report on the run page
+      - name: Show report
+        run: cat reports/daily_report.md >> "$GITHUB_STEP_SUMMARY"
+
+      # Save the new files only when something changed
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dashboard_data reports
+          git diff --cached --quiet || git commit -m "Update daily data and report"
+          git pull --rebase
+          git push

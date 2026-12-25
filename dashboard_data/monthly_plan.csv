@@ -1,0 +1,25 @@
+day_type,local_month,month_name,start_hour,best_window,busy_day_pct_of_peak,days_checked,safe_days_pct,hot_days_pct,planning_advice
+Weekday,1,Jan,11,11:00 to 15:00,48.5,67,97.0,0.0,Plan work here
+Weekday,2,Feb,10,10:00 to 14:00,50.5,61,90.2,0.0,Plan work here
+Weekday,3,Mar,10,10:00 to 14:00,50.8,64,89.1,6.3,Plan work here
+Weekday,4,Apr,12,12:00 to 16:00,44.1,66,100.0,0.0,Plan work here
+Weekday,5,May,10,10:00 to 14:00,46.4,66,87.9,12.1,Plan work here
+Weekday,6,Jun,7,07:00 to 11:00,53.5,63,39.7,38.1,Check forecast first
+Weekday,7,Jul,7,07:00 to 11:00,60.6,69,4.3,76.8,Urgent work only
+Weekday,8,Aug,7,07:00 to 11:00,61.8,64,0.0,92.2,Urgent work only
+Weekday,9,Sep,7,07:00 to 11:00,65.9,65,0.0,49.2,Urgent work only
+Weekday,10,Oct,7,07:00 to 11:00,58.0,68,23.5,22.1,Check forecast first
+Weekday,11,Nov,10,10:00 to 14:00,49.9,62,95.2,0.0,Plan work here
+Weekday,12,Dec,11,11:00 to 15:00,50.8,66,89.4,0.0,Plan work here
+Weekend,1,Jan,9,09:00 to 13:00,44.6,24,100.0,0.0,Plan work here
+Weekend,2,Feb,11,11:00 to 15:00,41.7,24,100.0,0.0,Plan work here
+Weekend,3,Mar,11,11:00 to 15:00,39.6,29,100.0,0.0,Plan work here
+Weekend,4,Apr,11,11:00 to 15:00,39.2,24,100.0,0.0,Plan work here
+Weekend,5,May,7,07:00 to 11:00,43.7,27,92.6,7.4,Plan work here
+Weekend,6,Jun,7,07:00 to 11:00,46.5,27,63.0,37.0,Check forecast first
+Weekend,7,Jul,7,07:00 to 11:00,51.8,24,20.8,79.2,Check forecast first
+Weekend,8,Aug,7,07:00 to 11:00,54.5,29,17.2,79.3,Urgent work only
+Weekend,9,Sep,7,07:00 to 11:00,56.7,25,64.0,36.0,Check forecast first
+Weekend,10,Oct,7,07:00 to 11:00,52.5,25,80.0,20.0,Plan work here
+Weekend,11,Nov,10,10:00 to 14:00,43.8,27,100.0,0.0,Plan work here
+Weekend,12,Dec,10,10:00 to 14:00,43.6,25,100.0,0.0,Plan work here

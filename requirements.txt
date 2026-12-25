@@ -1,0 +1,4 @@
+# Packages used by pipeline.py
+duckdb==2.0.1
+pandas==3.0.5
+requests==2.34.2
