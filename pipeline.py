@@ -42,8 +42,13 @@ REPORT_FOLDER = Path("reports")
 EIA_BASE = "https://api.eia.gov/v2/electricity/rto/"
 WEATHER_HISTORY_URL = "https://archive-api.open-meteo.com/v1/archive"
 WEATHER_FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
+BACKUP_FORECAST_URL = "https://api.weather.gov/points/"
 RELIABILITY_URL = ("https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/"
                    "nightly/core_eia861__yearly_reliability.parquet")
+
+# Tells each source who is asking, which the Weather Service requires
+HEADERS = {"User-Agent": "electricity-demand-monitor "
+           "(github.com/Vidhidesai27/electricity-demand-monitor)"}
 
 CITIES = {
     "San Jose": (37.34, -121.89),
@@ -57,17 +62,18 @@ CITIES = {
 # ---------------------------------------------------------------------------
 # STEP 1: EXTRACT
 # ---------------------------------------------------------------------------
-def download(url, params, source):
+def download(url, params, source, tries=4):
     """Download from a source, retrying short outages.
 
     Errors never show the request address, because it contains the API key.
     """
     problem = "no response"
-    for attempt in range(4):
+    for attempt in range(tries):
         if attempt > 0:
             time.sleep(30 * attempt)
         try:
-            response = requests.get(url, params=params, timeout=120)
+            response = requests.get(url, params=params, timeout=120,
+                                    headers=HEADERS)
         except requests.RequestException as error:
             problem = type(error).__name__
             continue
@@ -119,13 +125,47 @@ def extract_weather(url, extra, source):
         hourly = download(url, {
             "latitude": lat, "longitude": lon,
             "hourly": "temperature_2m", **extra,
-        }, f"{source} {city}").json()["hourly"]
+        }, f"{source} {city}",
+            tries=4 if "start_date" in extra else 2).json()["hourly"]
         table = pd.DataFrame(hourly)
         table["city"] = city
         tables.append(table)
     result = pd.concat(tables, ignore_index=True)
     print(f"  {source}: {len(result):,} rows")
     return result
+
+
+def extract_backup_forecast():
+    """Get daily highs from the US National Weather Service.
+
+    Used only when the main forecast source is busy.
+    """
+    rows = []
+    for city, (lat, lon) in CITIES.items():
+        # First find the forecast page for this location, then read it
+        point = download(f"{BACKUP_FORECAST_URL}{lat},{lon}", {},
+                         f"Backup location {city}").json()
+        periods = download(point["properties"]["forecast"], {},
+                           f"Backup forecast {city}").json()["properties"]["periods"]
+        for period in periods:
+            # Daytime periods hold the high temperature, in Fahrenheit
+            if period["isDaytime"]:
+                rows.append({"time": period["startTime"][:10] + "T15:00",
+                             "temperature_2m": (period["temperature"] - 32) * 5 / 9,
+                             "city": city})
+    print(f"  Backup forecast: {len(rows):,} rows")
+    return pd.DataFrame(rows)
+
+
+def extract_forecast():
+    """Get the 7 day forecast, using the backup if the main source fails."""
+    try:
+        return extract_weather(WEATHER_FORECAST_URL, {
+            "forecast_days": 7,
+            "timezone": "America/Los_Angeles"}, "Weather forecast")
+    except RuntimeError as error:
+        print(f"  {error}. Using the backup source")
+        return extract_backup_forecast()
 
 
 def save_table(con, name, table):
@@ -147,13 +187,13 @@ def extract_all(con, api_key):
     save_table(con, "raw_fuel",
                extract_eia(api_key, "fuel-type-data/data/", "fueltype", "OTH"))
 
+    # Get the small forecast first, before the large history uses up the limit
+    save_table(con, "raw_outlook", extract_forecast())
+
     yesterday = (datetime.now(timezone.utc) - timedelta(days=1)).date()
     save_table(con, "raw_weather", extract_weather(WEATHER_HISTORY_URL, {
         "start_date": START_DATE, "end_date": str(yesterday),
         "timezone": "GMT"}, "Weather history"))
-    save_table(con, "raw_outlook", extract_weather(WEATHER_FORECAST_URL, {
-        "forecast_days": 7,
-        "timezone": "America/Los_Angeles"}, "Weather forecast"))
 
     # Load the yearly reliability file, then remove the temporary copy
     temporary = Path("reliability_temp.parquet")
@@ -695,7 +735,7 @@ In total, that is about {extra_hours / 1e6:.1f} million extra customer hours wit
 - Reliability figures exclude major event days. They do not show the cause of outages.
 - Planning limits are assumptions made for this project, not official PG&E rules.
 
-Sources: EIA Hourly Grid Monitor, Open-Meteo, and EIA Form 861 through PUDL.
+Sources: EIA Hourly Grid Monitor, Open-Meteo, National Weather Service, and EIA Form 861 through PUDL.
 """
     REPORT_FOLDER.mkdir(exist_ok=True)
     (REPORT_FOLDER / "daily_report.md").write_text(report, encoding="utf-8")
