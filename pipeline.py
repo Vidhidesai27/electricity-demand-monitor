@@ -426,7 +426,10 @@ def build_utility_tables(con):
             HAVING COUNT(*) = (SELECT COUNT(DISTINCT report_year) FROM yearly)
                AND MIN(customers) >= 1000000
         )
-        SELECT *, outage_minutes / outages_per_customer AS restoration_minutes,
+        -- Some utilities changed names, so use the newest name for every year
+        SELECT * REPLACE (ARG_MAX(utility_name, report_year)
+                   OVER (PARTITION BY utility_id) AS utility_name),
+               outage_minutes / outages_per_customer AS restoration_minutes,
                CASE utility_id WHEN 14328 THEN 'PG&E' WHEN 17609 THEN 'SCE'
                     WHEN 16609 THEN 'SDG&E'
                     ELSE 'Other large utilities' END AS peer_group
@@ -514,6 +517,13 @@ def run_checks(con):
     pge = one("SELECT COUNT(*) FROM utility_gap")
     years = one("SELECT COUNT(DISTINCT report_year) FROM utility_kpis")
     check("PG&E comparison years", pge, pge >= 7 and pge == years)
+
+    # Each utility needs one name that covers every year
+    broken = one("""SELECT COUNT(*) FROM (
+                        SELECT utility_name FROM utility_kpis GROUP BY utility_name
+                        HAVING COUNT(*) <> (SELECT COUNT(DISTINCT report_year)
+                                            FROM utility_kpis))""")
+    check("Utility names with wrong years", broken, broken == 0)
 
     # Warn if the one hour label error appears again
     as_labeled, moved = con.execute("""
