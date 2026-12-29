@@ -1,11 +1,11 @@
 check,result,status,checked_at_utc
-Hours since latest demand,1.3,Pass,2026-12-29 00:20
-Usable demand hours %,99.93,Pass,2026-12-29 00:20
-Demand hours with battery data %,99.85,Pass,2026-12-29 00:20
-Duplicate hours,0,Pass,2026-12-29 00:20
-Blank temperatures %,0.0,Pass,2026-12-29 00:20
-Month and day type plans,24,Pass,2026-12-29 00:20
-Days in the outlook,7,Pass,2026-12-29 00:20
-PG&E comparison years,7,Pass,2026-12-29 00:20
-Utility names with wrong years,0,Pass,2026-12-29 00:20
-Recent hour labels look right,Yes,Pass,2026-12-29 00:20
+Hours since latest demand,1.1,Pass,2026-12-29 22:05
+Usable demand hours %,99.93,Pass,2026-12-29 22:05
+Demand hours with battery data %,99.86,Pass,2026-12-29 22:05
+Duplicate hours,0,Pass,2026-12-29 22:05
+Blank temperatures %,0.0,Pass,2026-12-29 22:05
+Month and day type plans,24,Pass,2026-12-29 22:05
+Days in the outlook,7,Pass,2026-12-29 22:05
+PG&E comparison years,7,Pass,2026-12-29 22:05
+Utility names with wrong years,0,Pass,2026-12-29 22:05
+Recent hour labels look right,Yes,Pass,2026-12-29 22:05
