@@ -10,7 +10,7 @@ Weekday,8,Aug,7,07:00 to 11:00,61.8,64,0.0,92.2,Urgent work only
 Weekday,9,Sep,7,07:00 to 11:00,65.9,65,0.0,49.2,Urgent work only
 Weekday,10,Oct,7,07:00 to 11:00,58.0,68,23.5,22.1,Check forecast first
 Weekday,11,Nov,10,10:00 to 14:00,49.9,62,95.2,0.0,Plan work here
-Weekday,12,Dec,11,11:00 to 15:00,50.8,66,89.4,0.0,Plan work here
+Weekday,12,Dec,11,11:00 to 15:00,50.8,64,89.1,0.0,Plan work here
 Weekend,1,Jan,9,09:00 to 13:00,44.6,24,100.0,0.0,Plan work here
 Weekend,2,Feb,11,11:00 to 15:00,41.7,24,100.0,0.0,Plan work here
 Weekend,3,Mar,11,11:00 to 15:00,39.6,29,100.0,0.0,Plan work here
@@ -22,4 +22,4 @@ Weekend,8,Aug,7,07:00 to 11:00,54.5,29,17.2,79.3,Urgent work only
 Weekend,9,Sep,7,07:00 to 11:00,56.7,25,64.0,36.0,Check forecast first
 Weekend,10,Oct,7,07:00 to 11:00,52.5,25,80.0,20.0,Plan work here
 Weekend,11,Nov,10,10:00 to 14:00,43.8,27,100.0,0.0,Plan work here
-Weekend,12,Dec,10,10:00 to 14:00,43.5,25,100.0,0.0,Plan work here
+Weekend,12,Dec,10,10:00 to 14:00,43.5,27,100.0,0.0,Plan work here
