@@ -1,23 +1,23 @@
 # Daily Maintenance Planning Report
 
-Updated December 31, 2026 at 21:33 UTC. All data checks passed.
+Updated January 01, 2027 at 21:48 UTC. All data checks passed.
 
-## Latest full day: Tuesday, December 29, 2026
+## Latest full day: Wednesday, December 30, 2026
 
-- Peak customer demand: **29,353 MWh**, or 59% of the 3 year peak
-- High temperature: **56°F**, average of five cities
+- Peak customer demand: **28,803 MWh**, or 58% of the 3 year peak
+- High temperature: **58°F**, average of five cities
 
 ## Next 7 days
 
 | Day | High °F | Best window | Advice |
 |---|---|---|---|
-| Thu Dec 31 | 58 | 10:00 to 14:00 | Plan work here |
 | Fri Jan 01 | 55 | 11:00 to 15:00 | Plan work here |
-| Sat Jan 02 | 57 | 09:00 to 13:00 | Plan work here |
-| Sun Jan 03 | 55 | 09:00 to 13:00 | Plan work here |
+| Sat Jan 02 | 53 | 09:00 to 13:00 | Plan work here |
+| Sun Jan 03 | 54 | 09:00 to 13:00 | Plan work here |
 | Mon Jan 04 | 59 | 11:00 to 15:00 | Plan work here |
-| Tue Jan 05 | 62 | 11:00 to 15:00 | Plan work here |
-| Wed Jan 06 | 65 | 11:00 to 15:00 | Plan work here |
+| Tue Jan 05 | 60 | 11:00 to 15:00 | Plan work here |
+| Wed Jan 06 | 61 | 11:00 to 15:00 | Plan work here |
+| Thu Jan 07 | 63 | 11:00 to 15:00 | Plan work here |
 
 ## Monthly plan
 
@@ -34,7 +34,7 @@ Updated December 31, 2026 at 21:33 UTC. All data checks passed.
 | September | 07:00 to 11:00 | 0% | 07:00 to 11:00 | 64% | Urgent work only |
 | October | 07:00 to 11:00 | 24% | 07:00 to 11:00 | 80% | Check forecast first |
 | November | 10:00 to 14:00 | 95% | 10:00 to 14:00 | 100% | Plan work here |
-| December | 10:00 to 14:00 | 88% | 10:00 to 14:00 | 100% | Plan work here |
+| December | 10:00 to 14:00 | 87% | 10:00 to 14:00 | 100% | Plan work here |
 
 A safe day stays at or below 50% of peak demand during the window, with a high under 85°F.
 
